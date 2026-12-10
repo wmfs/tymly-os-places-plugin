@@ -1,3 +1,19 @@
+## [1.28.0](https://github.com/wmfs/tymly-os-places-plugin/compare/v1.27.0...v1.28.0) (2026-12-10)
+
+### Build system dependencies :hammer:
+
+* **deps-dev:** update dependency @wmfs/tymly to v1.328.1 ([#386](https://github.com/wmfs/tymly-os-places-plugin/issues/386)) ([6d1ed13](https://github.com/wmfs/tymly-os-places-plugin/commit/6d1ed132d722a9c295252dbac0005f416ce09f64))
+* **deps-dev:** update dependency @wmfs/tymly to v1.333.0 ([#387](https://github.com/wmfs/tymly-os-places-plugin/issues/387)) ([9113063](https://github.com/wmfs/tymly-os-places-plugin/commit/9113063f75e3dce400b6f88843be9c8ffa36cef7))
+* **deps-dev:** update dependency @wmfs/tymly to v1.334.0 ([#390](https://github.com/wmfs/tymly-os-places-plugin/issues/390)) ([dc996eb](https://github.com/wmfs/tymly-os-places-plugin/commit/dc996eb08a906c8a74be7d10a7685ee8cb67582b))
+* **deps-dev:** update dependency cz-conventional-changelog to v6 ([#392](https://github.com/wmfs/tymly-os-places-plugin/issues/392)) ([642188d](https://github.com/wmfs/tymly-os-places-plugin/commit/642188d8658b85e94d8ad69cc4c9c8aadadc4dcf))
+* **deps-dev:** update dependency semantic-release to v26 ([#393](https://github.com/wmfs/tymly-os-places-plugin/issues/393)) ([c502d7b](https://github.com/wmfs/tymly-os-places-plugin/commit/c502d7bca747ef6a4b218f695b458f4f1c4aea4f))
+* **deps:** update dependency axios to v1.22.0 ([#391](https://github.com/wmfs/tymly-os-places-plugin/issues/391)) ([ed49ce1](https://github.com/wmfs/tymly-os-places-plugin/commit/ed49ce16c5a890afa966c8b735f2fa0faed24e37))
+
+### CICD Configuration Changes :construction_worker:
+
+* add tymly-ci commit check [sc-34622] ([5ceee51](https://github.com/wmfs/tymly-os-places-plugin/commit/5ceee519b979a5b06f3bd93383d85f7b09c18c1d))
+* use wmfs/tymly-ci@1 [sc-34622] ([#389](https://github.com/wmfs/tymly-os-places-plugin/issues/389)) ([97b9ce5](https://github.com/wmfs/tymly-os-places-plugin/commit/97b9ce5b505e02d320a898b77267ac4e46930940))
+
 ## [1.27.0](https://github.com/wmfs/tymly-os-places-plugin/compare/v1.26.0...v1.27.0) (2026-11-16)
 
 ### Build system dependencies :hammer:
